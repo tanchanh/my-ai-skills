@@ -6,7 +6,7 @@ Kho lưu trữ các kỹ năng AI có thể tái sử dụng trên nhiều nền
 
 Mỗi kỹ năng được tổ chức trong một thư mục riêng và có file hướng dẫn chính tên là `SKILL.md`.
 
-Các kỹ năng trong kho được viết bằng tiếng Việt, theo cấu trúc Agent Skills để thuận tiện cho con người đọc, chỉnh sửa và cho các hệ thống AI tương thích sử dụng.
+Nội dung từng kỹ năng có thể được viết bằng tiếng Việt hoặc tiếng Anh. Ngôn ngữ của tên kỹ năng nên tương ứng với ngôn ngữ nội dung để dễ nhận biết và quản lý.
 
 ## Cách sử dụng
 
@@ -30,12 +30,18 @@ my-ai-skills/
 
 ## Quy ước xây dựng kỹ năng
 
-- Tên thư mục và trường `name`: tiếng Anh, chữ thường, các từ nối bằng dấu gạch ngang.
-- Nội dung mô tả và hướng dẫn: tiếng Việt.
+- Tên thư mục và trường `name` phải giống nhau.
+- Tên kỹ năng dùng ngôn ngữ tương ứng với nội dung: kỹ năng tiếng Việt dùng tên tiếng Việt không dấu; kỹ năng tiếng Anh dùng tên tiếng Anh.
+- Tên kỹ năng viết thường, các từ nối bằng dấu gạch ngang để tương thích với quy tắc đặt tên của Agent Skills.
+- Nội dung mô tả và hướng dẫn viết cùng ngôn ngữ với kỹ năng.
 - Mỗi kỹ năng nằm trong một thư mục riêng và có file `SKILL.md`.
 - Phiên bản dùng định dạng `YYYY.MM.DD`, ví dụ `2026.12.09`.
 - Cập nhật phiên bản khi nội dung kỹ năng được sửa đổi.
 - Mỗi kỹ năng tập trung vào một nhóm nhiệm vụ cụ thể và có thể sử dụng độc lập.
+
+Ví dụ:
+- Kỹ năng tiếng Việt: `viet-de-hieu`
+- Kỹ năng tiếng Anh: `fact-checking`
 
 ## Định hướng
 
